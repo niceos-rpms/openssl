@@ -1,0 +1,138 @@
+{
+  "counts": {
+    "patches": 1,
+    "sources": 8,
+    "total": 9
+  },
+  "items": [
+    {
+      "dst_name": "openssl-3.5.6.tar.gz",
+      "gost12": "8a4c9de8fb324bef771609c97c2b5cc999c0a758e6e0326908a0e614a4b174c6",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "openssl-3.5.6.tar.gz",
+      "remote_url": "https://www.openssl.org/source/openssl-3.5.6.tar.gz",
+      "sha256": "deae7c80cba99c4b4f940ecadb3c3338b13cb77418409238e57d7f31f2a3b736",
+      "size": 53121812,
+      "token": "https://www.openssl.org/source/openssl-3.5.6.tar.gz",
+      "wanted": "openssl-3.5.6.tar.gz"
+    },
+    {
+      "dst_name": "rehash_ca_certificates.sh",
+      "gost12": "23e7837c5f225d20abf1ddbeaf67205f5453fe5c07df9aa7b4954ab2138bbdd4",
+      "index": 1,
+      "kind": "Source",
+      "pool_path": "rehash_ca_certificates.sh",
+      "remote_url": null,
+      "sha256": "dc7cd076faeec1a75c7877c3c526d2c390c5f9ddfd56f15fc170ca645944919d",
+      "size": 1945,
+      "token": "rehash_ca_certificates.sh",
+      "wanted": "rehash_ca_certificates.sh"
+    },
+    {
+      "dst_name": "provider_default.cnf",
+      "gost12": "f90554f22497e38ff6b21c1df805b54a01d393fb4ef0cba48506f8f1d5af2c34",
+      "index": 2,
+      "kind": "Source",
+      "pool_path": "provider_default.cnf",
+      "remote_url": null,
+      "sha256": "2eeafb8dfeb055e3cf551cb2bfc74dcb29c519e0cd1da07e9e042798d06528b8",
+      "size": 1987,
+      "token": "provider_default.cnf",
+      "wanted": "provider_default.cnf"
+    },
+    {
+      "dst_name": "distro.cnf",
+      "gost12": "0b5543abbd3da8d9eabd176beb2b474ea40fc5cef52bb54c83d6d9858affb621",
+      "index": 3,
+      "kind": "Source",
+      "pool_path": "distro.cnf",
+      "remote_url": null,
+      "sha256": "8a5635a74300943193afc0e9f70c18106911cf174379322fb90851d218888403",
+      "size": 1111,
+      "token": "distro.cnf",
+      "wanted": "distro.cnf"
+    },
+    {
+      "dst_name": "user.cnf",
+      "gost12": "1783dffa04a8acb253681aa3551e67cb93b8fc851b52f24628e7831d0cfcc679",
+      "index": 4,
+      "kind": "Source",
+      "pool_path": "user.cnf",
+      "remote_url": null,
+      "sha256": "7425702f6396df059e51ed5e14b4d1bafdde577b5f3fda620a4264c5c6793729",
+      "size": 576,
+      "token": "user.cnf",
+      "wanted": "user.cnf"
+    },
+    {
+      "dst_name": "jitterentropy.c",
+      "gost12": "f7842d2dbd6fe24ccf4e77d1425bdc0627f00483d4fb5a86c9ed755a83114f94",
+      "index": 5,
+      "kind": "Source",
+      "pool_path": "jitterentropy.c",
+      "remote_url": null,
+      "sha256": "ca7e74ed1bf032d56b5887e1430fd44fed9f879325da2189b01d92910c591252",
+      "size": 15442,
+      "token": "jitterentropy.c",
+      "wanted": "jitterentropy.c"
+    },
+    {
+      "dst_name": "provider_gost.cnf",
+      "gost12": "3d865bf02a9d0b199c613f7c32ee8095ed4fa9cf170225e0c409add82b945e03",
+      "index": 6,
+      "kind": "Source",
+      "pool_path": "provider_gost.cnf",
+      "remote_url": null,
+      "sha256": "55119344171dbb9fe94e5ed40293752576fb1bf3293e9eb1534af8811bb57e4b",
+      "size": 272,
+      "token": "provider_gost.cnf",
+      "wanted": "provider_gost.cnf"
+    },
+    {
+      "dst_name": "gost_engine.cnf",
+      "gost12": "c91f8a8c61d22803b737cf05c3ad7c8d042eb08f1c2ef7c30866e70d669a3f86",
+      "index": 22,
+      "kind": "Source",
+      "pool_path": "gost_engine.cnf",
+      "remote_url": null,
+      "sha256": "7df6efe4701629064526f64f4dc614fa6db26414c8d00d5422c183b9e0874981",
+      "size": 1926,
+      "token": "gost_engine.cnf",
+      "wanted": "gost_engine.cnf"
+    },
+    {
+      "dst_name": "openssl-cnf.patch",
+      "gost12": "4dfbd30bad91134a16d69b917a16e3e717fb5a2db0ae6003b4b1aebd1922f6ea",
+      "index": 0,
+      "kind": "Patch",
+      "pool_path": "openssl-cnf.patch",
+      "remote_url": null,
+      "sha256": "5e831c64597e58058888e19e9688c83c430b799582f1b50b89473d2dec0deb8e",
+      "size": 1574,
+      "token": "openssl-cnf.patch",
+      "wanted": "openssl-cnf.patch"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "openssl",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "3.5.6-1",
+    "name": "openssl",
+    "release": "1",
+    "version": "3.5.6"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "openssl.spec",
+    "gost12": "669b4dd86494e7e43a2e3cce0e1ec4b9391e1e4d1334cf2e22578955f6fb2912",
+    "preprocessed_sha256": "104abb9ae5912c7be84819e95a5a0c47c7397b6856026385274f67a969f021f3",
+    "sha256": "9a4c16ca14bd294001bcf9f79ad16046d0d54c1e21d2a5814913325c1291bb25"
+  }
+}

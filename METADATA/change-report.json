@@ -1,0 +1,71 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "openssl",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "3.5.6-1",
+        "old": "3.5.6-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "openssl",
+        "old": "openssl"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "3.5.6",
+        "old": "3.5.6"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 9,
+      "old_total": 9,
+      "removed": [],
+      "unchanged": [
+        "distro.cnf",
+        "gost_engine.cnf",
+        "jitterentropy.c",
+        "openssl-3.5.6.tar.gz",
+        "openssl-cnf.patch",
+        "provider_default.cnf",
+        "provider_gost.cnf",
+        "rehash_ca_certificates.sh",
+        "user.cnf"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "9a4c16ca14bd294001bcf9f79ad16046d0d54c1e21d2a5814913325c1291bb25",
+      "exists_in_core": true,
+      "new_sha256": "9a4c16ca14bd294001bcf9f79ad16046d0d54c1e21d2a5814913325c1291bb25",
+      "old_lock_sha256": "9a4c16ca14bd294001bcf9f79ad16046d0d54c1e21d2a5814913325c1291bb25"
+    },
+    "spec_file": "openssl.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "openssl",
+  "run_id": "20260427T175349Z"
+}

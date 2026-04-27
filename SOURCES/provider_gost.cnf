@@ -1,0 +1,15 @@
+# Built: ООО "НАЙС СОФТ ГРУПП" 5024245440 <niceos@ncsgp.ru>
+
+[openssl_init]
+providers = provider_sect
+
+[provider_sect]
+default = default_sect
+gost = gost_sect
+
+[default_sect]
+activate = 1
+
+[gost_sect]
+module = /usr/lib/ossl-modules/gostprov.so
+activate = 1

@@ -1,0 +1,342 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.openssl.org"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache-2.0"
+          }
+        }
+      ],
+      "name": "openssl",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "openssl"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "3.5.6-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "9a4c16ca14bd294001bcf9f79ad16046d0d54c1e21d2a5814913325c1291bb25"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "b5485b9bb2df77d89ba794eda57a404dcc10f60e215e9c36c54f2e09aec432e2"
+        }
+      ],
+      "purl": "pkg:rpm/openssl@3.5.6-1",
+      "type": "library",
+      "version": "3.5.6-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "deae7c80cba99c4b4f940ecadb3c3338b13cb77418409238e57d7f31f2a3b736"
+        }
+      ],
+      "name": "openssl-3.5.6.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://www.openssl.org/source/openssl-3.5.6.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "openssl-3.5.6.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "dc7cd076faeec1a75c7877c3c526d2c390c5f9ddfd56f15fc170ca645944919d"
+        }
+      ],
+      "name": "rehash_ca_certificates.sh",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "1"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "rehash_ca_certificates.sh"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "rehash_ca_certificates.sh"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "2eeafb8dfeb055e3cf551cb2bfc74dcb29c519e0cd1da07e9e042798d06528b8"
+        }
+      ],
+      "name": "provider_default.cnf",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "2"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "provider_default.cnf"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "provider_default.cnf"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "8a5635a74300943193afc0e9f70c18106911cf174379322fb90851d218888403"
+        }
+      ],
+      "name": "distro.cnf",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "3"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "distro.cnf"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "distro.cnf"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "7425702f6396df059e51ed5e14b4d1bafdde577b5f3fda620a4264c5c6793729"
+        }
+      ],
+      "name": "user.cnf",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "4"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "user.cnf"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "user.cnf"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "ca7e74ed1bf032d56b5887e1430fd44fed9f879325da2189b01d92910c591252"
+        }
+      ],
+      "name": "jitterentropy.c",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "5"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "jitterentropy.c"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "jitterentropy.c"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "55119344171dbb9fe94e5ed40293752576fb1bf3293e9eb1534af8811bb57e4b"
+        }
+      ],
+      "name": "provider_gost.cnf",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "6"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "provider_gost.cnf"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "provider_gost.cnf"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "7df6efe4701629064526f64f4dc614fa6db26414c8d00d5422c183b9e0874981"
+        }
+      ],
+      "name": "gost_engine.cnf",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "22"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "gost_engine.cnf"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "gost_engine.cnf"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "5e831c64597e58058888e19e9688c83c430b799582f1b50b89473d2dec0deb8e"
+        }
+      ],
+      "name": "openssl-cnf.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "openssl-cnf.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "openssl-cnf.patch"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.openssl.org"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache-2.0"
+          }
+        }
+      ],
+      "name": "openssl",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "openssl"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "3.5.6-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "9a4c16ca14bd294001bcf9f79ad16046d0d54c1e21d2a5814913325c1291bb25"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "b5485b9bb2df77d89ba794eda57a404dcc10f60e215e9c36c54f2e09aec432e2"
+        }
+      ],
+      "purl": "pkg:rpm/openssl@3.5.6-1",
+      "type": "library",
+      "version": "3.5.6-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

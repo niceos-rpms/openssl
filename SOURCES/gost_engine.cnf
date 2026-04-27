@@ -1,0 +1,39 @@
+# Built: ООО "НАЙС СОФТ ГРУПП" 5024245440 <niceos@ncsgp.ru>
+#
+# Конфигурация OpenSSL для поддержки ГОСТ-алгоритмов в NiceOS
+#
+# Этот файл активирует движок ГОСТ в OpenSSL, обеспечивая использование
+# российских криптографических стандартов, таких как ГОСТ 28147-89 и ГОСТ Р
+# 34.10-2012. Используется для шифрования, подписей и других операций,
+# требующих соответствия российским требованиям.
+
+# Секция инициализации OpenSSL
+[openssl_init]
+# Указывает секцию с настройками криптографических движков
+engines = engine_section
+
+# Секция настройки движков
+[engine_section]
+# Активация движка ГОСТ
+gost = gost_section
+
+# Секция конфигурации движка ГОСТ
+[gost_section]
+# Уникальный идентификатор движка ГОСТ
+engine_id = gost
+
+# Указание, что движок предоставляет все алгоритмы (шифрование, подписи и т.д.)
+default_algorithms = ALL
+
+# Параметры шифрования для ГОСТ 28147-89
+# Значение "id-Gost28147-89-CryptoPro-A-ParamSet" определяет набор параметров
+# CryptoPro A, который является одним из стандартных наборов для ГОСТ 28147-89
+CRYPT_PARAMS = id-Gost28147-89-CryptoPro-A-ParamSet
+
+[v3_ca]
+subjectKeyIdentifier = hash
+authorityKeyIdentifier = keyid,issuer
+basicConstraints = critical, CA:true, pathlen:0
+keyUsage = critical, digitalSignature, cRLSign, keyCertSign
+extendedKeyUsage = serverAuth, clientAuth, codeSigning, emailProtection
+
